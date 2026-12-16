@@ -2332,6 +2332,10 @@
       "1 giorno": {
         "salita": true,
         "variazione": 2.35048502592059
+      },
+      "1 settimana": {
+        "salita": false,
+        "variazione": -1.5901978183131993
       }
     }
   },
@@ -2367,6 +2371,10 @@
       "1 giorno": {
         "salita": false,
         "variazione": -3.9777718576718524
+      },
+      "1 settimana": {
+        "salita": false,
+        "variazione": -5.888687453391062
       }
     }
   },
@@ -2465,6 +2473,41 @@
         },
         "1 settimana": {
           "p_su": 0.648759623609923
+        }
+      }
+    },
+    "esito": {
+      "1 giorno": {
+        "salita": true,
+        "variazione": 1.124170949404668
+      }
+    }
+  },
+  {
+    "data": "2026-12-16",
+    "previsioni": {
+      "geopolitica": {
+        "1 giorno": {
+          "p_su": 0.5818181818181818
+        },
+        "1 settimana": {
+          "p_su": 0.6727272727272727
+        }
+      },
+      "oscillazioni": {
+        "1 giorno": {
+          "p_su": 0.5408203902827559
+        },
+        "1 settimana": {
+          "p_su": 0.5597609561752988
+        }
+      },
+      "combinato": {
+        "1 giorno": {
+          "p_su": 0.5730329407748763
+        },
+        "1 settimana": {
+          "p_su": 0.648520204894707
         }
       }
     },
