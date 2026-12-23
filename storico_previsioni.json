@@ -2601,41 +2601,6 @@
     }
   },
   {
-    "data": "2026-12-21",
-    "previsioni": {
-      "geopolitica": {
-        "1 giorno": {
-          "p_su": 0.5818181818181818
-        },
-        "1 settimana": {
-          "p_su": 0.6727272727272727
-        }
-      },
-      "oscillazioni": {
-        "1 giorno": {
-          "p_su": 0.5406374501992032
-        },
-        "1 settimana": {
-          "p_su": 0.5318725099601593
-        }
-      },
-      "combinato": {
-        "1 giorno": {
-          "p_su": 0.5729937393284007
-        },
-        "1 settimana": {
-          "p_su": 0.642544109277177
-        }
-      }
-    },
-    "esito": {
-      "1 giorno": {
-        "salita": false,
-        "variazione": -0.1418700258324801
-      }
-    }
-  },
-  {
     "data": "2026-12-22",
     "previsioni": {
       "geopolitica": {
@@ -2660,6 +2625,36 @@
         },
         "1 settimana": {
           "p_su": 0.642544109277177
+        }
+      }
+    },
+    "esito": {}
+  },
+  {
+    "data": "2026-12-21",
+    "previsioni": {
+      "geopolitica": {
+        "1 giorno": {
+          "p_su": 0.5818181818181818
+        },
+        "1 settimana": {
+          "p_su": 0.6727272727272727
+        }
+      },
+      "oscillazioni": {
+        "1 giorno": {
+          "p_su": 0.5404543642885612
+        },
+        "1 settimana": {
+          "p_su": 0.5608782435129741
+        }
+      },
+      "combinato": {
+        "1 giorno": {
+          "p_su": 0.5729545066332632
+        },
+        "1 settimana": {
+          "p_su": 0.648759623609923
         }
       }
     },
