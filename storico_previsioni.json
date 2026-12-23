@@ -2658,6 +2658,41 @@
         }
       }
     },
+    "esito": {
+      "1 giorno": {
+        "salita": false,
+        "variazione": -1.0278000215738992
+      }
+    }
+  },
+  {
+    "data": "2026-12-23",
+    "previsioni": {
+      "geopolitica": {
+        "1 giorno": {
+          "p_su": 0.5111111111111111
+        },
+        "1 settimana": {
+          "p_su": 0.6
+        }
+      },
+      "oscillazioni": {
+        "1 giorno": {
+          "p_su": 0.5402390438247012
+        },
+        "1 settimana": {
+          "p_su": 0.5597609561752988
+        }
+      },
+      "combinato": {
+        "1 giorno": {
+          "p_su": 0.5183930942895086
+        },
+        "1 settimana": {
+          "p_su": 0.5899402390438248
+        }
+      }
+    },
     "esito": {}
   }
 ]
