@@ -86,7 +86,7 @@
 <body>
   <h1>Oracolo dell'Oro</h1>
   <div class="riga-intestazione">
-    <div class="aggiornato">Aggiornato il 26/12/2026 alle 01:53</div>
+    <div class="aggiornato">Aggiornato il 26/12/2026 alle 07:57</div>
     <div class="blocco-aggiorna">
       <button id="btn-aggiorna" onclick="aggiornaDati()" style="display:none">&#8635; Aggiorna dati</button>
       <span id="stato-aggiorna" class="muted"></span>
@@ -104,7 +104,7 @@
     <div class="var" style="color:#1a7f37">+0.78% oggi</div>
     <div class="range-oggi muted">Range odierno: +0.08% / +1.63% ($3,621.40 &ndash; $3,677.60)</div>
     <div class="range-oggi muted">Apertura: $3,641.60 (+0.64%) &middot; Chiusura precedente: $3,618.60</div>
-    <div class="range-oggi muted">Mercato chiuso, riapre presto (ora di New York 19:51)</div>
+    <div class="range-oggi muted">Mercato chiuso, riapre presto (ora di New York 01:57)</div>
   </div>
 
   <section class="categoria" id="sezione-live" style="display:none">
@@ -122,8 +122,20 @@
         <div class="prev-card">
           <h3>1. Solo geopolitica</h3>
           <p class="muted">Basato solo sui casi storici reali delle categorie con notizie oggi.</p>
-          <p class="muted">Nessuna categoria con notizie rilevanti oggi: questo modello non ha un segnale da dare.</p>
-          <h4>1 giorno</h4><div class="prev-riga muted">dati insufficienti</div><h4>1 settimana</h4><div class="prev-riga muted">dati insufficienti</div>
+          <p class="muted">Categorie con notizie attive oggi: Escalation militare, De-escalation militare, Sanzioni, Shock energetico, Instabilita' politica, Politica monetaria, Crisi finanziaria.</p>
+          <h4>1 giorno</h4>
+      <div class="prev-riga">
+        <div class="prev-barra"><div class="prev-riempi" style="width:50%; background:#1a7f37"></div></div>
+        <div><b style="color:#1a7f37">50% probabilita' di salita</b>
+          <span class="muted">(50% di discesa &middot; n=55)</span></div>
+        <p class="muted">Autocorretto: finora ha indovinato la direzione il 46% delle volte (n=70) &rarr; fiducia scalata di conseguenza.</p>
+      </div><h4>1 settimana</h4>
+      <div class="prev-riga">
+        <div class="prev-barra"><div class="prev-riempi" style="width:50%; background:#1a7f37"></div></div>
+        <div><b style="color:#1a7f37">50% probabilita' di salita</b>
+          <span class="muted">(50% di discesa &middot; n=55)</span></div>
+        <p class="muted">Autocorretto: finora ha indovinato la direzione il 30% delle volte (n=66) &rarr; fiducia scalata di conseguenza.</p>
+      </div>
         </div>
         <div class="prev-card">
           <h3>2. Solo oscillazioni storiche</h3>
@@ -151,13 +163,13 @@
       <div class="prev-riga">
         <div class="prev-barra"><div class="prev-riempi" style="width:50%; background:#1a7f37"></div></div>
         <div><b style="color:#1a7f37">50% probabilita' di salita</b>
-          <span class="muted">(50% di discesa &middot; n=0)</span></div>
+          <span class="muted">(50% di discesa &middot; n=55)</span></div>
         <p class="muted">Autocorretto: finora ha indovinato la direzione il 44% delle volte (n=70) &rarr; fiducia scalata di conseguenza.</p>
       </div><h4>1 settimana</h4>
       <div class="prev-riga">
         <div class="prev-barra"><div class="prev-riempi" style="width:50%; background:#1a7f37"></div></div>
         <div><b style="color:#1a7f37">50% probabilita' di salita</b>
-          <span class="muted">(50% di discesa &middot; n=0)</span></div>
+          <span class="muted">(50% di discesa &middot; n=55)</span></div>
         <p class="muted">Autocorretto: finora ha indovinato la direzione il 29% delle volte (n=66) &rarr; fiducia scalata di conseguenza.</p>
       </div>
         </div></div>
@@ -343,7 +355,31 @@
         <i>&quot;missile strike&quot; OR airstrike OR offensive OR bombing</i> (inglese).
         Ricerca volutamente ristretta: in giorni tranquilli e' normale vedere poche o nessuna notizia.
       </p>
-      <p class="muted">Nessuna notizia recente trovata per questa categoria.</p>
+      <ul class='notizie'>
+          <li>
+            <a href="https://news.google.com/rss/articles/CBMilgFBVV95cUxPYTlKMVdCMGc2TEJwdUZ6bnE3ZUVrbHFYTUYzYkRSUTZkUThFNUIxZXl0OERibjR3eWNTQ3VoNU14dFlmcjVPZmwyYXlZeXpWVEtMaFA1SkRHS2xHeGRaQlpuXzhDd3djZUpwbHZ0OVM1YmR3VmE0RzYzd1N5UlpIM2N1eEp0YmRDQVE5cmdyeGJHenVXX1E?oc=5" target="_blank">Ucraina, attacco missilistico su Kiev: danni alla rete idrica - In Terris</a>
+            <span class="muted">26/12 07:36</span>
+          </li>
+          <li>
+            <a href="https://news.google.com/rss/articles/CBMi5wFBVV95cUxOOHVRX0xOYjNuNjZObTlvU3dRUG9IUFduM1UxNjE4RWJIX0EwNHVySXZBd043OUFJdVZuS3JCdEFXTG1oMDFvSlA2X3VNYmZfdWpERE41eXZ1OUNWeXRJcVRkbk01S0tnUWZWS2EwbDVHd3ljMGdBOTBFMHRNSms1aTVnWXJ0cmVxY0VrZWpmZ0QtSVRFNHJNLUVoYXZVdVpJdUZYVndtSklYTXh3S2x5eHRkZ09rUVdLZHlmdTNSNW5xaGZWcG1kUzZ6bTM0NEhzb01kdGNSNVZPdkdBN3ZtLWhxTUt4ZjTSAewBQVVfeXFMTWdQVDBfRG1Db1BHVHpVbzVweUxDRmlDWmExWFJrZmZHSGpzcWNGSUtqTXY3MHRUQ2V6YTRsbWZEMDNXUUFfd0FzZ0w1M2lhVFpUcnpwOUt5V0JUdzZCNlZsdlJURHpNWHFEenh3NGQwWl9LTWtNc2RIaG5kaGZPczJLWmxpUUd6NXZiaGhVVG0wRWRyRlpITGl4N190ZGo0UGsxX0IzS3hEZXhpbGJhNWlTY2VBTENmMm51a0dCd1RwQVdDdlNVU2h3TmhXWVV1d1p6Smd2Y3BYa3E4UzA4Vnd3dzZ0ME1VaXlMZTY?oc=5" target="_blank">Offensiva russa dopo la tregua: colpita Kiev, l&#x27;esplosione del missile - RaiNews</a>
+            <span class="muted">26/12 05:52</span>
+          </li>
+          <li>
+            <a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxOSG5Kd2R4eXRJX05KUXBMRmxZTTVOY0ZxRmZGUmRPeGdBbUI5T19YWW15bjczc09LbWNFOGVQWHBzdndZdXYwS09xRTlrVUIzRHNldks2YUNLcDF6N25JYlZvUzRMTFZTMDYxTVZlWW9DSWE5SDAtbF9ubHFUdjdFbW53V1pMTlEydEZTUmV0Y3NpVl9oOXBB?oc=5" target="_blank">Looking back at Nashville’s Christmas Day bombing 6 years later - WSMV</a>
+            <span class="muted">26/12 03:45</span>
+          </li>
+          <li>
+            <a href="https://news.google.com/rss/articles/CBMibkFVX3lxTFBYNlJ1V2JBcnAyOXg4ak0tWDBVbWxiVjdYY2thWE5fLXlSOUhCQ050RUxQdnI5c2MzZ2Uza3psR01DQ1NPSHB5Zi1MTlREQ0dVM1VQZVpoQ1lWcW1kZm8wTG1JajFveXY1OGY5Szhn?oc=5" target="_blank">L&#x27;esercito del Sudan dice di aver respinto un&#x27;offensiva del gruppo paramilitare delle RSF proveniente dall&#x27;Etiopia - Il Post</a>
+            <span class="muted">25/12 20:28</span>
+          </li>
+          <li>
+            <a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxNVlBVenJCQzZZQ0dPd0xCVV81a1FCSkxyYTdBTGJ3UlRnNHYtLWJ5VHlVMHJYbFlMZUtQRi14Mkctd19GbWtFYnRzeHdlYlBDWHFSQkNsNkFzblNuMV9PMTRabUNpTDJOM2RPcjFoUzNDS0YyMkppTVhlYkFLaVpMN2o4TlNjWThjXzlQSndPek82R1JDZzRQU3V0Ymo2S1NieFhSY05HX0MxZHdrU2dmQjdmWWlXTnJPRHJsanpR?oc=5" target="_blank">Six years after Christmas Day bombing in Nashville, demolition, restoration continues - Tennessee Lookout</a>
+            <span class="muted">24/12 12:05</span>
+          </li>
+          <li>
+            <a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxOMjZ1UlhxUy1JbUEyM2xOcXhCczZSTUJ4MzFUQWQ4OW1XcktSY2hQY00tam9fVGlEMURTRUYzVjVwV0hBTG5jMG1jSm5wc1hKWHRhZ1F1MlZpOXNqSUVKTGdidngtakd4dG52MzRUeEpOVjF6YklHTWlGbGtOUGppYjdzblpaRlBPRGx4amNrcUVMUExGR1pzaFl3RXh6SHF3enBMSVItNzFNa0Fa?oc=5" target="_blank">Russian Offensive Campaign Assessment, December 22, 2026 - Institute for the Study of War</a>
+            <span class="muted">23/12 03:42</span>
+          </li></ul>
 
       <h3>Casi simili nel passato (dati reali)</h3>
       
@@ -424,7 +460,31 @@
         <i>&quot;ceasefire&quot; OR truce OR armistice</i> (inglese).
         Ricerca volutamente ristretta: in giorni tranquilli e' normale vedere poche o nessuna notizia.
       </p>
-      <p class="muted">Nessuna notizia recente trovata per questa categoria.</p>
+      <ul class='notizie'>
+          <li>
+            <a href="https://news.google.com/rss/articles/CBMi8wFBVV95cUxNcXBpejg0Mkc2aTM2UUEtRWQ2MlduQjlic0JsNUtnUEJZMmVmSUdFbDFOb2VDM1IwcGMwaHlObWFmT29pOVFYWlJIaXhmaVg5cGlWZlhWQVFRZ1hreXdzbTNFd2pxNTdaU0lpX29ZN0VxLTlNamQ5UTFYTFJGWk1NS0NVZkF5ckliUnlwNFhOcl80aWtETl80cHFmQktBbDMxRkw1QXZGT2ZsbkIzMVhuNUY2R1htb1BpY1lDWUs5S2Z1V01ySzBnZ0VNRWpxb3lHZGl5QXhveXZkeV9GYVZQMVM3VzRRbkZwR25RQlQ1clN3ZHfSAfgBQVVfeXFMUGVIaklVcEVOdFlTeHBka3RqRmZSSGZ1TEpvSGdwRUN0aUMwM2NHai1pZ1hTRWFrdFhia2p1RWhxRUpuSkNnbXBNeXVXZGJWQ3ZUbDAzMzlSb0NPbmwxUG04QnEybHUwMl9kNk1GQ3cwanF4bTFtZGgtMUhvQ1d5aXh4UmxPREFwNEJKeWxBby10bjlRSmoxLUdPNjlDUEw5b0JDRFppLU9jM003QXNBYkE3WlFLUjhjYUk1R2JoV2hGMXZZajFyUlJOcXVqMElfbk92VjVCbnlrQnVWVnIyNEYwa01RWC1XUENzdnJNOUp6dE9DSzkzQmg?oc=5" target="_blank">Conclusa la tregua in Ucraina, Kiev sotto attacco - ANSA</a>
+            <span class="muted">26/12 03:51</span>
+          </li>
+          <li>
+            <a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxPV3k4ODFxZUZGMzNuTHZZOG5KdDZaNmNxVmxBNnA4NDczQXphZGJ2dFJsUkZ1dXk2WnJDbl9KTkJiN0I3ODdIOXZHRGctQnZjVmhGNVdDd2ZpQlpVSXZkaWZQNlcweklTSGtHY0IzdTkwNWUwaU9RM1VoU293RnI0R2ZmckhnUGVCczROODFJektXeEZxejN0elA3cjBDcS15MjBEMkxnWHI5akh4alo3b1Bn0gG3AUFVX3lxTE5SbTNrODZaaXh5c2kwTUQwWXpkY0pNVF9GME9jZ3ByYmdOT0JHYjRNWHNZeHZlX0dERnJSdHdGbkFHbEpNTGJfVy03VU9XUjFiVGUzMkZpSGJ1Y0pTNzdWNTluUlhFUFdaY3JsOGRpV2ozX1RNaDNtcDU0TXp3cGVDdmJPTDYybG9qOHZvTGI2NXZBSXBZOG96bHZkcGg0MFpldzhsTFBWYXhacmhGVm1MNncwQjFrYw?oc=5" target="_blank">Russian missile attack hits Kyiv after Christmas truce ends, says mayor - Al Jazeera</a>
+            <span class="muted">26/12 02:39</span>
+          </li>
+          <li>
+            <a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5" target="_blank">Kyiv mayor says city hit by missiles after Christmas ceasefire - Reuters</a>
+            <span class="muted">26/12 01:58</span>
+          </li>
+          <li>
+            <a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPQ2hxaWR4QzFCdjMtS2ZzZlk1NlF5RndQd1NaaERSR2F3d21tZXdTM0VKZDlvZkZkWUhPeml4enZxakxnSGhhY0NaY1V1OHZRM3FrMmw2U3YxNlU2VGtzX1dTLTh6N0pFMzFFSHBMeHlGOVd2aXoxX1lWcy1mRF9KdkJXN0Q?oc=5" target="_blank">Russian missiles target Kyiv after Christmas truce ends - AFP.com</a>
+            <span class="muted">26/12 00:02</span>
+          </li>
+          <li>
+            <a href="https://news.google.com/rss/articles/CBMilgFBVV95cUxNYUc3bkFpZ0xFMWplQ1lQVjg2STQ5V0FsekQ4OWJCSUNuSnN5NnphY0Y1cVRNTnd6RVp4T09PbkpKX1l3VkF5SUk0YnR0Z2l4RXZYT0xncGRuWUZyelpVTzUteVV2NEFQV0xrN3hOMjNSczI0bklHTzZJc0tBcE5sQ3cxSFFDNzZZUVI1aFM2RlRWT0hnREE?oc=5" target="_blank">Ucraina: scaduta la tregua di Natale, missili su Kiev - AGI</a>
+            <span class="muted">25/12 23:39</span>
+          </li>
+          <li>
+            <a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxOTjF4dTZwM2l3QThKMXd6SGdpVlR6bGVEeTZ5Vm5xaTFoZE5UTnFmNXJSdXd6YWN0U3BjZGxGSHBwdS1DUUQwRGY5TEl5NDdNa1B6MlM2U3NIMFN1TmF5cWg3OXhobzk3ZTB2amFJaXJGV1RDSk92TXZ0MDZLb1l0d2pla3J2ZkduYlEwTi12M0pUaXBiNFVJRzY0UHp3eHdjbXNN?oc=5" target="_blank">Dalle armi alla tregua. Il Natale riaccende la speranza per l&#x27;Ucraina - Vatican News</a>
+            <span class="muted">24/12 10:22</span>
+          </li></ul>
 
       <h3>Casi simili nel passato (dati reali)</h3>
       
@@ -490,7 +550,31 @@
         <i>&quot;new sanctions&quot; OR embargo OR &quot;export controls&quot;</i> (inglese).
         Ricerca volutamente ristretta: in giorni tranquilli e' normale vedere poche o nessuna notizia.
       </p>
-      <p class="muted">Nessuna notizia recente trovata per questa categoria.</p>
+      <ul class='notizie'>
+          <li>
+            <a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE5QQUNrd1VLV1F2bF80UjBIaFUtRnJzcDhYQkNKWVB3RGt6cHdtZ0Vwc1dpbV9EYU5aVnRwZ3JnZUlpZHV3YTR6ckZMSVAtVm9QTWtnV191TlNrbmEyOG5DU2lSMmVJX2F3V2l1OXFyMA?oc=5" target="_blank">Export controls can help prevent war in Asia - Noahpinion</a>
+            <span class="muted">25/12 20:37</span>
+          </li>
+          <li>
+            <a href="https://news.google.com/rss/articles/CBMinAFBVV95cUxOWVNvNXVaRWdEbF9tTmh1b1lCZm9GbC0zMklnbkR4eUZhcEpwa0JMckItSE9SQ19YSUxFRTBEVlFSZjlUWU4wRFl6YXV0M0ZiVG1qOFNrTUFEQVFSQWczRVpid2x5Yi1QSnRfamNiSEQ2NEM3M25RUlpCRFlGM1NWVXZ4NFFHZU9IaS1LeFlBVm9jMVFsQkJYVXBDOTY?oc=5" target="_blank">Trump will sign sweeping export controls bill despite reservations - NBC News</a>
+            <span class="muted">24/12 18:38</span>
+          </li>
+          <li>
+            <a href="https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZ2tRTzE1M0RjVHpRTkdsdkFJQ1UzV1RhT2tQcWd1MU9sLUIybEJfdVBHODVyVzY5WDFTb3o5alZ0V0xkZy1hN2pZLU9raVJ1UnhfQXkzSjV2LTEyODdzQWRHMmFzQ2l4LXJ1ZERVZGVmMFJQcWRoN2xzT2xNNmJ6cUROSF83aDkzY2JJLUQ0TVo0N3otbXoxTkpIMWJSNUNRNEE1UW0wb3B4YjVadmdLZllFeGp5clFsR3YtVExuQXBpeE9Qc0g5SzJQVXFfQnl5c21peHBLU25zV1dKVmYtNDcxRDVOaFl5WHpj?oc=5" target="_blank">The Export Controls Modernization Act Passes Congress: Tighter AI Chip Controls, Chip Security Requirements and More - Global Sanctions and Export Controls Blog</a>
+            <span class="muted">24/12 12:40</span>
+          </li>
+          <li>
+            <a href="https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTmYwajRyaXZJNnVmdmhmQTVBSk1PVWRfWWJCVDNuZGJrY0g2T0hkdURXZDhCYUROSHNhMF81cml5UmVrNTZ0UDZ6N0d3Wm9iN3JmdVo3Zy1WRVVqQldaMVQzaGNPak5KZTFKLWVrcm5ENTVtUjY4dTgxTERKMkdGMkRWckpuelRmWmJweTBlRzUxLWNxVDM5SmVNYS1UMTM5aXRCM0pfb3FrSnRXd3ZfaWdWeEpxM1d4cFh4SHRpWDRfcThlVmNuMGtVSnRiQmYtb2M5cFNuN1h6QzZC?oc=5" target="_blank">S&amp;P 500, Nasdaq futures dip as chip export-control bill rekindles AI jitters - TradingView</a>
+            <span class="muted">22/12 13:30</span>
+          </li>
+          <li>
+            <a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTE40UWR3M1lsZE1IdjgweWYtdkhhcUhiRUt4aUlfY2tSekw4MmpLWkRRX1hxWXFHOHVzYTBEaTlLc1ZxeC1WZl9SZ2RFVG94UQ?oc=5" target="_blank">Embargo: cos’è, cosa comporta e il caso della crisi di Cuba - deQuo</a>
+            <span class="muted">22/12 11:19</span>
+          </li>
+          <li>
+            <a href="https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdUFOeFNrQkR5cUFuQ201b2tHNktFWVlFVHk5aXdpMXM4cVJBbVFKVE5hZjVrR2Z0eXRGTmY5dTRpaTVZZTlSV2ZfdzliaXBoT2V1Q0pyTlowMXVYNjg1X1VfQndEVTZNLS1hQWZoRHlzVi1tMGE3SXdSYk1yVDNRc1FiU0ZqODFrWXk0clczQUtiQ2N1RTFvWGMwMWJSWGJiUVhqaE1JX3BBZzF1WHhQS25VR3VNYXNncVNrUUtWejEzWkZHTUFET2tod0tvTm8xd3Zv?oc=5" target="_blank">Sicurezza pubblica, danni al patrimonio degli enti locali: nuove sanzioni e risarcimenti a carico dei genitori - Il Giornale dei Comuni</a>
+            <span class="muted">22/12 10:15</span>
+          </li></ul>
 
       <h3>Casi simili nel passato (dati reali)</h3>
       
@@ -566,7 +650,31 @@
         <i>pipeline OR OPEC OR &quot;strait of hormuz&quot; OR refinery OR oil</i> (inglese).
         Ricerca volutamente ristretta: in giorni tranquilli e' normale vedere poche o nessuna notizia.
       </p>
-      <p class="muted">Nessuna notizia recente trovata per questa categoria.</p>
+      <ul class='notizie'>
+          <li>
+            <a href="https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVFRtUkJJVERPVGEySlNZOFZjQXlzRHJyLWkxRGppTFhyRE5JTUhlYUE0QVNvd0JoRTFZSmVpM20xWDNKU00tTGV2Y1U4NmhGN3djb3R6M1ZFYnQxNkpyTWRQMWJmRTJjajZ1N0twbG5kYXRVcnFvdTJEeXdCS21pUHhnb3EwY3Q0cnA5Mi1feDZHWUZyczIwZV9TRGNiek5WdG9JUE0yZUViS0RIZFdaeXNfckV6cDVyak5DMTREd3gta0U5RGRSWnVncXYxR25VdnM4TW9Sa2hLSjA4aVJOZHVIVGdlZw?oc=5" target="_blank">Stretto di Hormuz, i Pasdaran iraniani annunciano due petroliere in fiamme e le accusano di contrabbando di greggio - Notizie Geopolitiche</a>
+            <span class="muted">26/12 06:58</span>
+          </li>
+          <li>
+            <a href="https://news.google.com/rss/articles/CBMingFBVV95cUxPSkdBOTA4UldqeUxpQUJYWDNpeFFld1pySlFIeTVTcUVhdF9HZWpVc0UwNTFxcThGZFFfc3hoMHp1YkFjeV9nODhTY3NRLV8tN3BTQUJpZE9NSkJwS0RPWjVYaGFOeXhQbkJ1UDNmcEZnR0Z5VDdDanVMdEdzTkpVSXlGNl91Rm9aVmFKTFp4MThRc2NmS3ZVdlk1ejZqd9IBowFBVV95cUxOVHBoOWdLNU11ODlQNW1Oc3lfZjFKOEd0c2dfQnBBdlVpbTY2aUFUai15Y0NEUkE4S3RBQ1U5Y3FrTXdpUC1KSW84VXpRLUtiUnBwbHBCTVM3V2hpanNUcVdjYllqUkkyblIzZ1NOUjRFd0tzYThpdGZpU0xVbEFJS2xfc0U1XzB4cU5Kc2Z4cDBhSV82dTlJVnVXTmpudmEzSlFN?oc=5" target="_blank">How is Iran exporting oil despite the US naval blockade? - Al Jazeera</a>
+            <span class="muted">25/12 19:24</span>
+          </li>
+          <li>
+            <a href="https://news.google.com/rss/articles/CBMingFBVV95cUxOV1NhRWp0MjJWOHFjZGI3S1BVTXJDOExXWjF4RkFLRUxpRGV3QVBuQ1JsUnVFUl9mRWNCWktJMmFzU1NDbWE5N3U3T1Y1eUhlM3h4RTgxdUJ2bTNaZW1OckZ4MWpSN1RZQXRjSDNpUkNhZHptTElIZE9uYkxhTEpOMWZfRm5YS3dadjJOTXI3UEtUZGlHSF9GSk1EOWViQQ?oc=5" target="_blank">How Will Iran’s Regime Survive 2027 Without Oil Revenues? - National Council of Resistance of Iran - NCRI</a>
+            <span class="muted">25/12 18:19</span>
+          </li>
+          <li>
+            <a href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxQa0hEbkhOZm11ekc3OWZWcENUZW4wRnpBQ1lPaW9OOHNYOGFvYm9vN3hVdHlJSlpJUFdBaHE2ZVJvTlEzZThfM19QZ2F3YmZOeDEyaV9UOEdyMmRoZ3luMGFndW9wQV9rbzBvWnVFVUdUanpKZUlHZVprUlV3X3ViRlBqVGE3WGwxR3FhNW9YRDIyVjU1THZIWEJsTFUtaDIwaUYxQmJLYTFKQnk4ajd4YnFKczhQZHhoMjVnQnhKYldHcWM?oc=5" target="_blank">Cosa ha spinto gli Emirati Arabi Uniti ad uscire dall’OPEC - Treccani</a>
+            <span class="muted">24/12 11:09</span>
+          </li>
+          <li>
+            <a href="https://news.google.com/rss/articles/CBMieEFVX3lxTE5QNnF2blFxaXlkRkxQdlhfb0NTNlR2SXZGc3k1ZFpNUnVvaW9iUTUtN2tvOVdRN0VDajNhakFkanliY1dDakdRdDc3R05oV293dVpoYkZZRnFMdE85ZUFHUmdzdWpUQ0U2LUQxMDJKWXBFX3gzNFNpZNIBfkFVX3lxTE5KY0dpOXlyQ29TRG90WW9KTlhSSE8xZWFnTlpLZkw1RmZrVXRIZld2V3M5SUFtM1FodlgyemdBdGpGT2g3d09CeDdRWFV4dDlqLVVQdHRnQWV0RVZqVWFubWV0eEUtaHhwTTlTMjVNZ3gxV3pObEN2b1lvVjFjQQ?oc=5" target="_blank">Oil slips as Trump eases Iran fears, but set for big annual gain - CNBC</a>
+            <span class="muted">24/12 05:29</span>
+          </li>
+          <li>
+            <a href="https://news.google.com/rss/articles/CBMiggJBVV95cUxQY1lMMXRfbWF2VXNUNldWd1lVTW42RndQdmh5bmdKQVM2alh6OG0xdlp0cWVHWmxLeGlPYXk1ZXFZeDFpM1Z4WlIwLW1mSmZjSTEtUWNZdWFtWm9wNnRfSGlaLWVfZExzRnhKNTctdGNaNWJZLXdMQWk5YjZka01icmVwX2dhNlA1NUhkWllYMXBrWGc5cUhLTEZQQVBZLXktb0lEV0k4cUs3bXJ0MGd2a1RRcVB1TzVJUjNtV0pYZ01zeUExdHVLVGhYaEVuQWFiWHoxUTdQUmFWYXZNRko0YnJDM0NsQzhoWlFVUXA2a2hQV2d3NGdRNXlHTE1oZnJUMHc?oc=5" target="_blank">Nel gasdotto Blue Stream Eni è ancora socia al 50% di Gazprom. Il paradosso: colpa delle regole dell’Ue - Il Fatto Quotidiano</a>
+            <span class="muted">15/12 09:00</span>
+          </li></ul>
 
       <h3>Casi simili nel passato (dati reali)</h3>
       
@@ -637,7 +745,31 @@
         <i>&quot;coup d&#x27;etat&quot; OR &quot;snap election&quot; OR resignation</i> (inglese).
         Ricerca volutamente ristretta: in giorni tranquilli e' normale vedere poche o nessuna notizia.
       </p>
-      <p class="muted">Nessuna notizia recente trovata per questa categoria.</p>
+      <ul class='notizie'>
+          <li>
+            <a href="https://news.google.com/rss/articles/CBMi4wFBVV95cUxONHJ0dm9VQVZ1SGhQRm5kRlQ0WGwybWcxRG5UM0UySjNFM3J6OWZsTE5nME42dG1hNWtyeE1pYnhkaUJWcWd1NXJOY1pWME5zMUxmYnZrUlN0bkxYNjRqcmM3TF9QOUthYWFJb3hGbjVJcWRaQ0czMmUxaGl4UVg5YVdaMjhoTkRjTFRwZU42ZVhvemJ4c0lCUnpoLUJ6cGdCMXUxWDI0LW1pckFjakRsUG5od1pFeVh0c0plLTFLYzkwcjB2amRiUkg5azRZNVFzV1h2bmNGdFF3VDZVbHNsWFlETQ?oc=5" target="_blank">Warren School Board Seeks Applicants to Fill Seat After Ryan Valentino’s Resignation - TAPinto</a>
+            <span class="muted">26/12 02:42</span>
+          </li>
+          <li>
+            <a href="https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSUE2N0p2OFJvZ1d3SlBMdWFpanI0eHhlbkZkREFUaFE2SGpUWEJtZ1RjdFpsdkNPZENZaFVhT05ScVNNM1ZtN3BBTUNuUGtwZFB2MzdCOVBXVlN3eTVMbS1lU2paZ3Q5YUZTMEJzQ0ctM29YZVhIR1RuR1JyZE9hT3BLbzlYTl9SNElhNlJMTzZhT0xiVlJwUWd3a2VNMDhLOEU3NS1SSTdrV0NILWtPd1FaTFJ5Z0NxbnlLM21kVVAzZWRMNmx2bEZ2cTFveXJqbFFJX0txTGk?oc=5" target="_blank">Rep. Lauren Boebert&#x27;s Resignation Read Into Congressional Record By House Clerk - C-SPAN</a>
+            <span class="muted">24/12 18:23</span>
+          </li>
+          <li>
+            <a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxNOTVSMTBSYWVDbkFPdndOODdwVVFpOEwyWTQ3VFNtUXRaS08weHE5cF93a3lTMHEtR0k1dGdkS2lNWUlraC1jY3dUdnFudVF2eVQtZWMzZFk2S19YN0IzQWNtbUV3dEh6OGM5aE16RzV2aWhMb29YZkJZZy1uOExHUlJR?oc=5" target="_blank">Omissione contributiva e dimissioni per giusta causa - Filodiritto</a>
+            <span class="muted">23/12 13:00</span>
+          </li>
+          <li>
+            <a href="https://news.google.com/rss/articles/CBMi_wFBVV95cUxOd2t2SnYtLTdxSXgxOHpHS3puRzhWN0V4bHNsa2R2QmhweFdvZ040ZTlGXzZmRm8zX0xUVGpaUnNtczRyYmx2WmhEVmxYZjZqZU9ZSkxfTlcxX2NEZ0hFSE9nV2tRR3hfSE1nYnpSdW5qendseG00Nm5UczVUNC1pa2d3ZURrVzkzYWhCSTBaZGJqdW1Vd1R4aVNaOHFjTVpUNjRRSC1vUFNOTEtTN1hOdi1zX0tlV2ZxcXllWWlqNXhyM1A0dWNGcUFQSnpxMEtJSl9JR3hHeHB3aGRBTHlwaWNiQmxVWHdmVDU3YklwTWc1aU1tMTd6U3lER2JVNjDSAYQCQVVfeXFMTjJ1bEVlSFhkM3NGZFMtdkR3TWNSNHZydGZjQlRYZW9wRnhXLXRwWUZHZnU4OU9qMXBNUElhNnQtWk14UklvbFM0N0pUWVlySXRoV2ozS2lvemwyV1FCaUNNcXRxa0xWS0RrV1A1S21EN0NGY0VCWUJjTkRrMXZYSG1xd0VmY181TlNvQl9iTU1DWS1JNUhxeEZkeU1pbV9JUF9WZE45NUZJV09fWW1BTEYyWW1UUlhzLWFCQ1hHcGVmOGo3SVl4Zm1xSm8zd294VFdLaHJiTWdLTnE0ajVTcU5lT01Va3hHUUxEUmNUem9Zb0pHZUdtY2w2NVA0ZjhsT1dWR3k?oc=5" target="_blank">Ondata di dimissioni al Mic, ma per il ministero non c&#x27;è &#x27;nessun caos&#x27; - ANSA</a>
+            <span class="muted">22/12 19:50</span>
+          </li>
+          <li>
+            <a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxQbFRwMVk5Y2UzaUtiZmF5TExwRFduTVhhelh4OGRMazJjS1diazdUa2IxX19NYXo1NHdodjdSMDhLUkxuLTJvM3hrSF9uQi1yRWlCb29ZZ1l3WW5XRHNSQTV6ZXR2VV9TRm9LVG5iZUludWI3RWl4QkdVQVJSSlQ2VU9fMlZDa2ZMODVla25DT0IxT3pJRGdZVNIBngFBVV95cUxQQlotLWtCRUhPcm9QeGhIT0EyNk1WeWh0bmRsX0htbV9nZERUcGRZS1d2TGlXcHkxajZoNDRqQkJPLU5QQjdzUzF3aFl3c0NabFI2T3R6SjVlWERHWDNuaG1jcDNOUFZ1a2lFWUhlTnBna3NsX3VfRURvbDN3Sm9VWk9zU2xoNXVmSEpnRjBLa2g0ZkRaamFuc1hlMVRGdw?oc=5" target="_blank">Boebert launches Cameo account after House resignation - The Hill</a>
+            <span class="muted">22/12 13:47</span>
+          </li>
+          <li>
+            <a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE96QmpKMGdXMTZPYzRWMkdoQVN2Yl9wWEdFZE5ZeXRIa2tWaWc0SmxRZTZ6TkNuOFFTY0hHQTdwMTlWTF9Cb2F0WER4WURrcG9HOTk3S3VydHhtSFkzZy0xZzl3ZW1qSkUtWXZKZUJaRFpoNWdzczBncVlPYmhLazQ?oc=5" target="_blank">Ferrari annuncia le dimissioni di Frédéric Vasseur - Ferrari</a>
+            <span class="muted">14/12 09:00</span>
+          </li></ul>
 
       <h3>Casi simili nel passato (dati reali)</h3>
       
@@ -708,7 +840,31 @@
         <i>&quot;interest rate&quot; OR &quot;Federal Reserve&quot; OR &quot;rate cut&quot; OR &quot;rate hike&quot;</i> (inglese).
         Ricerca volutamente ristretta: in giorni tranquilli e' normale vedere poche o nessuna notizia.
       </p>
-      <p class="muted">Nessuna notizia recente trovata per questa categoria.</p>
+      <ul class='notizie'>
+          <li>
+            <a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxPbzBjXzNIZW9QSDhKMFc4aFRQSlYwRm5rdXE5dVJYQ09WN19aVWd3dm0zYVpqQlFvd3ZWUHpMdEc5UnRCYnJiMnlwcm4zWFZVRjZFcFFJM0dVYjh6WFpUUXNqY2dqeWJVZmFTMWFZSFA1WmhWWFRnQTlTRFZuMDhxV2dPQmtzRmVwald4a2p2S1JVOVZEMnc0bVFjVXVpSHI5VWJjeEpGenQzVmUya0E?oc=5" target="_blank">UAE markets subdued as US interest rate expectations weigh - Reuters</a>
+            <span class="muted">25/12 13:46</span>
+          </li>
+          <li>
+            <a href="https://news.google.com/rss/articles/CBMiigFBVV95cUxPM3h5NlVlQ19yd2c5RnBDaFBzLUdFYUhHdUVNckQ5NU5jdUtpRDRPTVJ5U2t0S2ZhOHVpdW9wRW03XzdjckFRVG5qS3p1QmJNYXdhSXNOakpLd2NGaVUxcUhQNTN0SGY3UVBWcDluaWxSTnlNRWRjbVQwQnlpa0x0NDlzMVlhTGFzWXc?oc=5" target="_blank">La Fed alza i tassi e accentua l’orientamento restrittivo - ING THINK Economic and financial analysis | ING THINK</a>
+            <span class="muted">25/12 10:20</span>
+          </li>
+          <li>
+            <a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxPT1Q5MHIycmMtdDdYcWY5RVNBNlhMWmlRWWdDMmZ4UW5YMVlNc3FoWnZCVjVUajFuWm0yQml0MWFxRWtZQWZSWXVDejh4S1B1QV9rTGtDa3VRdHVHVWV2WHFDdloxaFhkSzRuMDRXT1pralVCekVQREQwWUU3bGxlbl9n0gGHAUFVX3lxTFBUVWEtb01HaTVoOFhaeTZjSHlHUjRhcFNtbGVIWUgyeENqc3JnVjNEOGdzWDlZYzFldEEyckRweEViMXMxOUY5RGtFc090SG9uRzdXVWoxUXc5emZiaFlWTWpsT2N4ZW5tVXd3cDRuZ19zbzUzTXVVY05zWlF1MDZLTk9TZUVQSQ?oc=5" target="_blank">Gold heads for third straight weekly loss on Fed rate hike concerns - CNBC</a>
+            <span class="muted">24/12 05:29</span>
+          </li>
+          <li>
+            <a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcnBrMGxEbURWNW9jWGYxazg4cldlOWM3YW83bTBlWXFuMFA2dXZBbnAwekJWLWJTUjNGQU85YzlqNHRwckhRcHhjLWowV3pyNHdBaXlNUTVLemRaaVdOWFUzWlFQck1UeXNVdGIyTGVvcjRCajNyOVprUS1MZWhBbmtYWkp0YzJOeWs2bUZCYnRVdmNZRDJoMl9MWXB1cnNTNm41TUpGYkR5YUlNVEFjWkRLTVRkRGYy?oc=5" target="_blank">Advocates deliver over 10,000 signatures opposing BGE rate hike request to PSC - Maryland Matters</a>
+            <span class="muted">23/12 11:49</span>
+          </li>
+          <li>
+            <a href="https://news.google.com/rss/articles/CBMikAFBVV95cUxORjlQNHdWejBWR283S0pKODNDWGFxT05HdTczU3Z4TWJkTEl0Vl9vaU9fUWZCNnh5TnpVUWxqdFdVZk5mQ3JBYXNjTzNxZEpEaGhONzdQenJNVTFNeldXVFVQVjljamZjMDJQU2c4RVFlMTlfQms2cjJVSkdzNnkwT1UtUFZBZ2Q2U3dnYTNJMmY?oc=5" target="_blank">Tassi USA: cosa aspettarsi dalla Fed nel 2027? - Morningstar</a>
+            <span class="muted">21/12 11:24</span>
+          </li>
+          <li>
+            <a href="https://news.google.com/rss/articles/CBMiyAFBVV95cUxQU3hQZVN0ejl5NGxTcGk2RmFvVzI0bjNyVHEwOXdHZTQweVNnQWxqQng1R050NGlrZUxQbmpseGlQMVU4R2pPS1hYaFNCNmVLVmVOUnkzd1BpWUNBTHQta0Q1aDJWNFhZSTJJRFRWUnFmVVhLeEFIYmt6eFZFS1h2bFNVNlV4NC1xNktiVEFhRE95N05teDNiTkN3bDRVWUJJTWYtZVpIcFIxOWRscVlCRG9YN2VLd3NMRnVoM3VQUFVfSElPUFpGcg?oc=5" target="_blank">Con l’inflazione alta e i tassi di interesse in rialzo, l’economia italiana è quasi ferma - Confindustria</a>
+            <span class="muted">21/12 10:07</span>
+          </li></ul>
 
       <h3>Casi simili nel passato (dati reali)</h3>
       
@@ -774,7 +930,27 @@
         <i>&quot;bank failure&quot; OR &quot;banking crisis&quot; OR &quot;market crash&quot; OR &quot;market selloff&quot;</i> (inglese).
         Ricerca volutamente ristretta: in giorni tranquilli e' normale vedere poche o nessuna notizia.
       </p>
-      <p class="muted">Nessuna notizia recente trovata per questa categoria.</p>
+      <ul class='notizie'>
+          <li>
+            <a href="https://news.google.com/rss/articles/CBMizgFBVV95cUxPTG1ZQ1pRN2VrMUZxMEN3UVl1eHhrV0Zhbkw0QlhaQ3JjZ3hjS3NVcTZXNV90eHNpZjdZUWFfY2E4Vk13U1JMQzBPODg1Y0htNDVNTmNfM2hOaTQ0YU92X0pwclFzVGc0QTdHUnFYWW9xS2RjNnpHd3F5WUNBdFdyZGFkeTZkck9yVk1sVTh1ZDhzWlRuZ0tEUHJTZE1kZkVUdTJHRzltY1lMTmV1WFRLME9PZWRPdFQxdk5fV180TkpjTzJZdl94UXhVNEZoQQ?oc=5" target="_blank">If a Stock Market Crash Is Coming, These 3 Healthcare Stocks Are the Smartest Places to Hide - The Motley Fool</a>
+            <span class="muted">25/12 22:30</span>
+          </li>
+          <li>
+            <a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxPVTBBZTVaam1iN3BRMk5lYlhNNE45bU1xQ09CSVJobkdZLUxNanJ0TXFHZ1VQb3JlWklHUXRQWDRQMVFFS09MaElDdnVvZU1BelBoU0dtWm9NX19sVjJRZDFTcDNmQnZLNzlVSHR4Y20xMUlYNC1yWXM3aUMzZzlzSlRJbWVRSlh4SU8yajdQaDRFNGQtNjhBVkhtR1Ftb2dkUHo0NVNzdw?oc=5" target="_blank">Temi un crollo dei mercati nel 2027? Ecco 3 titoli da dividendo - Invezz</a>
+            <span class="muted">21/12 08:29</span>
+          </li>
+          <li>
+            <a href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxObVFqdmZSU1A5UFhvUGhGZUptcUwtZnVIN3BDVFdlc21hTlZta2lQQUZJdVR5bWh3MzlFNmZreHBPN0ttWkFfRWo0RFcyRFhRM0VxRlU4czMxaGZZbmhKdG9MSlR2alJkWG16MGpvT0R2eFRRNDRTSkNVSm9IbWNiYkRzXzFqWFNfZGUtR0FCZmpSOE94aHNoTUlFaHVjb2RjVndnUkNkTmlZak1BdWNOWWZVZ1pYQXJZbk5OQTdQYlQ?oc=5" target="_blank">&quot;Piero Sraffa, Scritti sulla crisi bancaria in Italia - 1922&quot;, undicesimo volume della Collana Biblioteca &quot;Enzo Grilli&quot; - Radio Radicale</a>
+            <span class="muted">16/12 18:10</span>
+          </li>
+          <li>
+            <a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxNYTFqV0ZRYmM5RDEzTV9GNWVtUi1SVW11d1AyVE92U280N0NVdHZIOVNvWVB5aHNZeGtqSnp5RE1IQnhiNXVUeFBDcTVKTEZWVnlsT1hjQTVfb2NDVVRvcDhQdWVzeDUwMWNXZUR2R0ZDR01nZmtBTExQZktmeWZXcXRwTzNnREt0RDByYTloS3I0OXhSOTY4RjVDMHRaRTAwNnFidmZXUTd6QWZxRFZFZXRB?oc=5" target="_blank">Warren wants OCC, FDIC, Fed to answer for Indiana bank failure - Banking Dive</a>
+            <span class="muted">03/12 09:00</span>
+          </li>
+          <li>
+            <a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNzlYMWlvTnpyckpsaExkX0RRVDZlaTNvV0RfQ25yYTdzVlJMcUFoS3U4bEpiYXNtaW5OMXhwTzNfNjlqeGlORnhOYm9yT2JlQTdVTVBHSzlzQldnelVueC1zUGFNNkhmakFJRzRPS05fRUVXYWxqVzhpc1M1WjJIWVkxSTRrMVhuQWdYaGpGLUNTc21yc2l4aFI5ODZNbDYxbXhKNTBkREFGRzA?oc=5" target="_blank">Dalle borse all&#x27;oro, ecco cosa c&#x27;è dietro il crollo dei mercati - Il Sole 24 ORE</a>
+            <span class="muted">20/11 09:00</span>
+          </li></ul>
 
       <h3>Casi simili nel passato (dati reali)</h3>
       
