@@ -2796,10 +2796,10 @@
     "previsioni": {
       "geopolitica": {
         "1 giorno": {
-          "p_su": 0.5818181818181818
+          "p_su": null
         },
         "1 settimana": {
-          "p_su": 0.6727272727272727
+          "p_su": null
         }
       },
       "oscillazioni": {
@@ -2812,10 +2812,10 @@
       },
       "combinato": {
         "1 giorno": {
-          "p_su": 0.5728229937393284
+          "p_su": 0.5398406374501992
         },
         "1 settimana": {
-          "p_su": 0.6421172453044963
+          "p_su": 0.5298804780876494
         }
       }
     },
